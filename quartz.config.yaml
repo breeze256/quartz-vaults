@@ -1,7 +1,7 @@
 extends: default
 configuration:
   pageTitle: WindyIsland's Notes
-  baseUrl: breeze256.github.io/quartz-vaults
+  baseUrl: notes.breeze256.ink
   theme:
     typography:
       header: "Noto Serif SC" # 标题字体
