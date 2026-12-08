@@ -15,6 +15,6 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "Typewriter"
+      theme: Minimal
       mode: both
       themeFonts: false
