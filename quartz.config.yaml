@@ -12,3 +12,9 @@ plugins:
     enabled: true
     options:
       renderEngine: "mathjax"
+  - source: "@quartz-themes/core"
+    enabled: true
+    options:
+      theme: Maple
+      mode: both
+      themeFonts: false
