@@ -1,0 +1,9 @@
+extends: default
+configuration:
+  pageTitle: WindyIsland's Notes
+  baseUrl: breeze256.github.io/quartz-vaults
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false # turn off a default plugin
+  - source: github:me/my-plugin # add one
+    enabled: true
