@@ -2,6 +2,13 @@ extends: default
 configuration:
   pageTitle: WindyIsland's Notes
   baseUrl: breeze256.github.io/quartz-vaults
+  theme:
+    typography:
+      header: "Noto Serif SC" # 标题字体
+      body: "Noto Sans SC"    # 正文字体
+      code: "Roboto Mono"      # 代码字体
 plugins:
-  - source: "@quartz-community/graph"
-    enabled: true # turn off a default plugin
+  - source: "@quartz-community/latex"
+    enabled: true
+    options:
+      renderEngine: "mathjax"
