@@ -17,6 +17,6 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "catppuccin"
+      theme: "obsidian-gruvbox"
       mode: both
       themeFonts: false
