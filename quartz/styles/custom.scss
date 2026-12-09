@@ -1,8 +1,16 @@
 .markdown-preview-view:not(.qt-0):not(.qt-0) {
     margin-left: 0;
-    line-height: 2.0;
+    line-height: 1.8;
 }
 
 mjx-container {
   font-size: .8em;
+}
+
+.page-title {
+  font-family: "Roboto Mono", "Noto Sans SC", monospace;
+}
+
+.folder-title {
+  font-family: "Roboto Mono", "Noto Sans SC", monospace;
 }
