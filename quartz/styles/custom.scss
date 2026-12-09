@@ -1,8 +1,10 @@
+/* Left-aligned content */
 .markdown-preview-view:not(.qt-0):not(.qt-0) {
   margin-left: 0;
   line-height: 1.6rem;
 }
 
+/* Correct folder line height */
 .folder-container div > a {
   line-height: inherit;
 }
@@ -11,10 +13,16 @@ mjx-container {
   font-size: .8em;
 }
 
+/* Title's fallback fonts */
 h1, h2, h3, h4, h5, h6, .folder-title {
   font-family: "Inter", "Noto Sans SC", sans-serif !important;
 }
 
 .folder-title {
   font-weight: 600;
+}
+
+/* Darker background */
+:where(body):is([saved-theme="dark"] *) {
+  --background-primary: #101010;
 }
