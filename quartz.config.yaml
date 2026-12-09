@@ -17,6 +17,6 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "obsidian-gruvbox"
+      theme: "prism"
       mode: both
       themeFonts: false
