@@ -4,9 +4,11 @@ configuration:
   baseUrl: notes.breeze256.ink
   theme:
     typography:
+      title: "Roboto Mono" # 站点标题字体
       header: "Noto Serif SC" # 标题字体
       body: "Noto Sans SC"    # 正文字体
       code: "Roboto Mono"      # 代码字体
+      interface: "Noto Sans SC" # 界面字体
 plugins:
   - source: "@quartz-community/latex"
     enabled: true
