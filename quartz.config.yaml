@@ -5,9 +5,9 @@ configuration:
   locale: zh-CN
   theme:
     typography:
-      header: "Schibsted Grotesk" # 标题字体
-      body: "Noto Sans SC"    # 正文字体
-      code: "Roboto Mono"      # 代码字体
+      header: "Inter"
+      body: "Noto Sans SC"
+      code: "Geist Mono"
 plugins:
   - source: "@quartz-community/latex"
     enabled: true
