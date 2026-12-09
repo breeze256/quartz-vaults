@@ -16,7 +16,7 @@ plugins:
   - source: "@quartz-community/obsidian-plugin-excalidraw"
     enabled: true
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: "refined-default"
       mode: both
