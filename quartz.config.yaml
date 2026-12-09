@@ -17,6 +17,6 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "obsidian-nord"
+      theme: "catppuccin.macchiato"
       mode: both
       themeFonts: false
