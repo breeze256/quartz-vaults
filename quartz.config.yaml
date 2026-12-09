@@ -18,6 +18,6 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "its-theme.nord"
+      theme: "wikipedia"
       mode: both
       themeFonts: false
