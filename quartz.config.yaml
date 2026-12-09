@@ -21,3 +21,5 @@ plugins:
       theme: "refined-default"
       mode: both
       themeFonts: false
+      aspects:
+        explorer: false
