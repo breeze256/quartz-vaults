@@ -5,7 +5,7 @@ configuration:
   locale: zh-CN
   theme:
     typography:
-      header: "Inter" # 标题字体
+      header: "Schibsted Grotesk" # 标题字体
       body: "Noto Sans SC"    # 正文字体
       code: "Roboto Mono"      # 代码字体
 plugins:
