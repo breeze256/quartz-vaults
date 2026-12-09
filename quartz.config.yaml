@@ -12,6 +12,8 @@ plugins:
     enabled: true
     options:
       renderEngine: "mathjax"
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
   - source: "@quartz-themes/core"
     enabled: true
     options:
