@@ -18,6 +18,6 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "catppuccin.macchiato"
+      theme: "its-theme.nord"
       mode: both
       themeFonts: false
