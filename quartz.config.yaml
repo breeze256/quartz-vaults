@@ -3,6 +3,7 @@ configuration:
   pageTitle: WindyIsland's Notes
   baseUrl: notes.breeze256.ink
   fonts:
+    useThemeFonts: false
     title: "Roboto Mono" # 站点标题字体
     interface: "Noto Sans SC" # 界面字体
   theme:
