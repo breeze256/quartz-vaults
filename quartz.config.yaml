@@ -17,6 +17,6 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "prism"
+      theme: "obsidian-nord"
       mode: both
       themeFonts: false
