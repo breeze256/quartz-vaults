@@ -18,7 +18,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: Tokyo Night
+      theme: "refined-default"
       mode: both
       themeFonts: false
       aspects:
