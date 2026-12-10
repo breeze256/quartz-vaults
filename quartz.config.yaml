@@ -1,6 +1,6 @@
 extends: default
 configuration:
-  pageTitle: WindyIsland's Notes 📓
+  pageTitle: WindyIsland's Notes
   baseUrl: notes.breeze256.ink
   locale: zh-CN
   theme:
