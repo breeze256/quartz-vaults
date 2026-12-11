@@ -19,12 +19,6 @@
   line-height: inherit;
 }
 
-.folder-title {
-  display: block;
-  line-height: inherit;
-  font-weight: 600;
-}
-
 mjx-container {
   font-size: .8em;
 }
@@ -45,4 +39,15 @@ body {
   --list-marker-color: var(--color-base-70);
   --nav-item-size: var(--font-ui-medium);
   --collapse-icon-color: var(--color-base-70);
+}
+
+.folder-title {
+  display: block;
+  line-height: inherit;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.nav-files-container {
+  padding-left: 0;
 }
