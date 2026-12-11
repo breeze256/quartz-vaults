@@ -23,3 +23,7 @@ plugins:
       themeFonts: false
       aspects:
         explorer: false
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      title: "Explorer"
