@@ -6,9 +6,23 @@
   min-width: 100%;
 }
 
-/* Correct folder line height */
-.folder-container div > a {
+/* Explorer: remove the extra line-box space under folder titles */
+.folder-container {
+  align-items: center;
+}
+
+.folder-container div > a.folder-button,
+.folder-container div > button.folder-button {
+  display: flex;
+  align-items: center;
+  padding: 0;
   line-height: inherit;
+}
+
+.folder-title {
+  display: block;
+  line-height: inherit;
+  font-weight: 600;
 }
 
 mjx-container {
@@ -18,10 +32,6 @@ mjx-container {
 /* Title's fallback fonts */
 h1, h2, h3, h4, h5, h6, .folder-title {
   font-family: "Inter", "Noto Sans SC", sans-serif !important;
-}
-
-.folder-title {
-  font-weight: 600;
 }
 
 /* refined-default customization */
