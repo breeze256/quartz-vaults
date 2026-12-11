@@ -18,7 +18,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "refined-default"
+      theme: "catppuccin.macchiato"
       mode: both
       themeFonts: false
       aspects:
