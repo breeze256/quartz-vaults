@@ -30,9 +30,10 @@ h1, h2, h3, h4, h5, h6, .folder-title {
 
 /* refined-default customization */
 
-/* Darker background */
+/* Darker background and lighter accent colors */
 :where(body):is([saved-theme="dark"] *) {
   --background-primary: #101010;
+  --color-accent-1: hsl(calc(var(--accent-h) - 3), calc(var(--accent-s) * 1.02), calc(var(--accent-l) * 1.2));
 }
 
 body {
