@@ -34,8 +34,9 @@ h1, h2, h3, h4, h5, h6, .folder-title {
 body {
   --list-marker-color: var(--color-base-70);
   --nav-item-size: var(--font-ui-medium);
+  --collapse-icon-color: var(--color-base-70);
 }
 
-.tree-item-self.mod-collapsible {
-  margin-bottom: 0;
+.tree-item-self {
+  line-height: 1rem;
 }
