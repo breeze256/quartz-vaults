@@ -49,6 +49,24 @@ body {
   color: var(--secondary);
 }
 
+/* Match Quartz's default explorer chevron */
+.explorer .folder-icon {
+  color: var(--secondary);
+  opacity: 1;
+}
+
+.explorer .folder-icon:hover {
+  color: var(--tertiary);
+}
+
+.explorer .folder-icon > svg.svg-icon {
+  width: 12px;
+  height: 12px;
+  stroke-width: 2px;
+  color: inherit;
+  transition: transform 0.3s;
+}
+
 .nav-files-container {
   padding-left: 0;
 }
