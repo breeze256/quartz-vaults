@@ -46,17 +46,17 @@ body {
   display: block;
   line-height: inherit;
   font-weight: 600;
-  color: var(--secondary);
+  // color: var(--secondary);
 }
 
 /* Match Quartz's default explorer chevron */
 .explorer .folder-icon {
-  color: var(--secondary);
+  // color: var(--secondary);
   opacity: 1;
 }
 
 .explorer .folder-icon:hover {
-  color: var(--tertiary);
+  // color: var(--tertiary);
 }
 
 .explorer .folder-icon > svg.svg-icon {
