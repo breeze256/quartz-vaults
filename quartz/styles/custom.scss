@@ -45,10 +45,11 @@ li.section-li > .section .meta {
 /* Match Quartz's default explorer chevron */
 .explorer .folder-icon {
   opacity: 1;
+  color: var(--color-base-50);
 }
 
 .explorer .folder-icon:hover {
-  color: var(--darkgray);
+  color: var(--color-base-60);
 }
 
 .explorer .folder-icon > svg.svg-icon {
