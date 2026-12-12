@@ -95,22 +95,27 @@ body {
   margin-block-end: 0;
 }
 
-/* Collapsed callout fold: remove the 1px line above the masked icon */
+/* Callout fold: draw the chevron with borders so no masked background edge remains */
 .callout-title .fold-callout-icon {
   padding: 0;
   background: none;
   -webkit-mask: none;
   mask: none;
+  position: relative;
+  width: 18px;
+  height: 18px;
 }
 
 .callout-title .fold-callout-icon::before {
   content: "";
-  display: block;
-  width: 18px;
-  height: 18px;
-  background-color: currentColor;
-  -webkit-mask: var(--callout-icon-fold) center / 18px 18px no-repeat;
-  mask: var(--callout-icon-fold) center / 18px 18px no-repeat;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translate(-50%, -50%) rotate(45deg);
 }
 
 /* Link color */
