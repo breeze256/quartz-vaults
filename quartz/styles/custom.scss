@@ -77,9 +77,9 @@ li.section-li > .section .meta {
 }
 
 body {
-  --list-marker-color: var(--color-base-70);
+  // --list-marker-color: var(--color-base-70);
   --nav-item-size: var(--font-ui-medium);
-  --collapse-icon-color: var(--color-base-70);
+  // --collapse-icon-color: var(--color-base-70);
 }
 
 .nav-files-container {
@@ -95,8 +95,6 @@ body {
   text-decoration-color: var(--link-color);
 }
 
-/*
 .internal-link:hover {
   color: var(--link-color-hover);
 }
-*/
