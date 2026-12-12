@@ -95,6 +95,24 @@ body {
   margin-block-end: 0;
 }
 
+/* Collapsed callout fold: remove the 1px line above the masked icon */
+.callout-title .fold-callout-icon {
+  padding: 0;
+  background: none;
+  -webkit-mask: none;
+  mask: none;
+}
+
+.callout-title .fold-callout-icon::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+  -webkit-mask: var(--callout-icon-fold) center / 18px 18px no-repeat;
+  mask: var(--callout-icon-fold) center / 18px 18px no-repeat;
+}
+
 /* Link color */
 .internal-link {
   color: inherit;
