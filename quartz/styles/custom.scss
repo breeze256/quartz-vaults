@@ -19,6 +19,12 @@
   line-height: inherit;
 }
 
+.folder-title {
+  display: block;
+  line-height: inherit;
+  font-weight: 600;
+}
+
 mjx-container {
   font-size: .8em;
 }
@@ -26,6 +32,31 @@ mjx-container {
 /* Title's fallback fonts */
 h1, h2, h3, h4, h5, h6, .folder-title {
   font-family: "Schibsted Grotesk", "Noto Sans SC", sans-serif !important;
+}
+
+.content-meta {
+  margin-bottom: 2rem;
+}
+
+li.section-li > .section .meta {
+  min-width: max-content;
+}
+
+/* Match Quartz's default explorer chevron */
+.explorer .folder-icon {
+  opacity: 1;
+}
+
+.explorer .folder-icon:hover {
+  color: var(--darkgray);
+}
+
+.explorer .folder-icon > svg.svg-icon {
+  width: 12px;
+  height: 12px;
+  stroke-width: 2px;
+  color: inherit;
+  transition: transform 0.3s;
 }
 
 /* refined-default customization */
@@ -40,31 +71,6 @@ body {
   --list-marker-color: var(--color-base-70);
   --nav-item-size: var(--font-ui-medium);
   --collapse-icon-color: var(--color-base-70);
-}
-
-.folder-title {
-  display: block;
-  line-height: inherit;
-  font-weight: 600;
-  // color: var(--secondary);
-}
-
-/* Match Quartz's default explorer chevron */
-.explorer .folder-icon {
-  // color: var(--secondary);
-  opacity: 1;
-}
-
-.explorer .folder-icon:hover {
-  // color: var(--tertiary);
-}
-
-.explorer .folder-icon > svg.svg-icon {
-  width: 12px;
-  height: 12px;
-  stroke-width: 2px;
-  color: inherit;
-  transition: transform 0.3s;
 }
 
 .nav-files-container {
