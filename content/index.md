@@ -2,5 +2,8 @@
 title: Home
 ---
 
-Welcome to this site.
-My blog: [breeze256\~ 📝](https://blog.breeze256.ink)
+### Welcome (￣▽￣)
+
+这里是我用 [Quartz](https://quartz.jzhao.xyz/) 发布的 Obsidian 个人笔记 (\*^-^\*)/.
+
+- 我的博客: [breeze256\~ 📝](https://blog.breeze256.ink)
