@@ -2,5 +2,5 @@
 title: Home
 ---
 
-Welcome to the site.
-My blog: [breeze256's blog](https://blog.breeze256.ink)
+Welcome to this site.
+My blog: [breeze256\~ 📝](https://blog.breeze256.ink)
