@@ -69,12 +69,16 @@ li.section-li > .section .meta {
   --bold-color: inherit;
   --link-color: var(--secondary);
   --link-color-hover: var(--text-accent-hover);
+  --link-external-color: var(--secondary);
+  --link-external-color-hover: var(--text-accent-hover);
 }
 
 :where(body):is([saved-theme="light"] *) {
   --bold-color: inherit;
   --link-color: var(--secondary);
   --link-color-hover: var(--text-accent-hover);
+  --link-external-color: var(--secondary);
+  --link-external-color-hover: var(--text-accent-hover);
 }
 
 body {
@@ -91,6 +95,7 @@ body {
   margin-block-end: 0;
 }
 
+/* Link color */
 .internal-link {
   color: inherit;
   text-decoration-color: var(--link-color);
@@ -98,4 +103,13 @@ body {
 
 .internal-link:hover {
   color: var(--link-color-hover);
+}
+
+.external-link {
+  color: inherit;
+  text-decoration-color: var(--link-external-color);
+}
+
+.external-link:hover {
+  color: var(--link-external-color-hover);
 }
